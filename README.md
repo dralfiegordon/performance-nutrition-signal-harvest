@@ -1,7 +1,5 @@
 # Performance Nutrition Signal Harvest
 
-![Performance Nutrition Signal Harvest — Dr Alfie Gordon](assets/promo/cover.jpg)
-
 **A weekly research habit, with the searching done for you.**
 
 Hi from Alfie 👋 I built Signal Harvest to help you spot useful developments in performance nutrition without spending hours searching. This open-source version helps you choose your sources, gather evidence and keep a readable weekly brief on your own laptop.
