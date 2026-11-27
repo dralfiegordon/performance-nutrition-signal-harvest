@@ -1,0 +1,18 @@
+{
+  "audience": "Sports nutrition practitioners",
+  "region": "Choose during onboarding",
+  "watchlist": [],
+  "rejected_event_keys": [],
+  "max_queries": 8,
+  "results_per_query": 5,
+  "sources": [
+    {"id":"research-jissn","lane":"Research","enabled":true,"query":"site:tandfonline.com \"sports nutrition\"","purpose":"Discover JISSN research; verify the journal, paper and publication date."},
+    {"id":"research-ijsnem","lane":"Research","enabled":true,"query":"site:journals.humankinetics.com \"sport nutrition\"","purpose":"Discover IJSNEM research; abstracts may be the only accessible evidence."},
+    {"id":"products","lane":"Products","enabled":true,"query":"(site:stack3d.com OR site:endurancesportswire.com) (launch OR launched) (nutrition OR carbohydrate OR hydration)","purpose":"Launch discovery; verify claims and launch date at the manufacturer."},
+    {"id":"safety","lane":"Safety","enabled":true,"query":"(site:fda.gov OR site:usada.org) (supplement OR sports nutrition) (recall OR warning)","purpose":"Official safety notices; distinguish affected products and territories."},
+    {"id":"certification","lane":"Safety","enabled":true,"query":"(site:sport.wetestyoutrust.com OR site:nsfsport.com) (certified OR certification)","purpose":"Certification discovery; undated database entries are not new events."},
+    {"id":"jobs-uk","lane":"Jobs","enabled":true,"query":"(site:uksport.gov.uk OR site:jobsinfootball.com) (\"performance nutritionist\" OR \"sports dietitian\")","purpose":"UK sports roles; verify posting date and vacancy at the employer."},
+    {"id":"jobs-us","lane":"Jobs","enabled":true,"query":"site:teamworkonline.com (\"sports nutrition\" OR \"performance nutrition\")","purpose":"US sports roles; partial public-web coverage only."},
+    {"id":"practice","lane":"Practice","enabled":true,"query":"(site:mysportscience.com OR site:gssiweb.org) (nutrition OR fueling OR hydration)","purpose":"Practical interpretation; disclose commercial interests and verify dates."}
+  ]
+}

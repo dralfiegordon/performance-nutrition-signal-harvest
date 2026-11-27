@@ -1,0 +1,4 @@
+interface:
+  display_name: "Performance Nutrition Signal Harvest"
+  short_description: "Set up source searches and local weekly briefs"
+  default_prompt: "Use $pn-signal-harvest to guide me through setup and create my first weekly brief."

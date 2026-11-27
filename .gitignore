@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.local.json
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+findings/
+candidates/
+reviewed/
+briefs/
