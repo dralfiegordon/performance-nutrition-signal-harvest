@@ -1,6 +1,6 @@
 ---
 name: pn-signal-harvest
-description: Set up and run a performance nutrition signal harvest with user-owned Firecrawl access, editable public-web sources and weekly HTML briefs saved locally. Use for onboarding, harvesting, reviewing findings or scheduling this project.
+description: Set up performance nutrition source searches with your own Firecrawl account, then review evidence and save weekly HTML briefs locally.
 ---
 
 # Performance Nutrition Signal Harvest
